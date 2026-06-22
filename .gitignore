@@ -1,0 +1,13 @@
+# Compiled Executables
+*.exe
+*.obj
+*.o
+
+# Build directories
+build/
+.vs/
+out/
+bin/
+
+# Test files
+test_input.txt
